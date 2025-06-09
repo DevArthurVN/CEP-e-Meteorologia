@@ -5,29 +5,52 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <link rel="stylesheet" type="text/css" href="css/style.css"/>
-    
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
     <script type="text/javascript" src="js/scripts.js" defer></script>
-    <title>Previsão Tempo via API</title>
+    <title>Consumindo CEP via API</title>
 </head>
 <body>
     <main>
         <!-- Principal -->
-        <h1>Previsão Tempo</h1>
-
+        <h2>Consulta Logradouro pelo CEP</h2>
         <div id="form">
             <div id="divInput" class="divInput">
                 <label for="cidade">Cidade</label>
                 <input type="text" name="cidade" id="cidade" class="cidade"/>
                 <button id="btnBuscar" onclick=PesquisaCidade()>Buscar</button>
-            
+                
             </div>
-            <!--Esta div inicia oculta e depois aparece para exibir o resultado-->
+            <!--div para exibi o resultado da pesquisa-->
+            <div id="divInput" class="divInput">
+                <label for="logradouro">Logradouro</label>
+                <input type="text" name="logradouro" id="logradouro" class="input"/>
+            </div>
+            <div id="divInput" class="divInput">
+                <label for="numero">Número</label>
+                <input type="text" name="numero" id="numero" class="input"/>
+            </div>
+            <div id="divInput" class="divInput">
+                <label for="complemento">Complemento</label>
+                <input type="text" name="complemento" id="complemento" class="input"/>
+            </div>
+            <div id="divInput" class="divInput">
+                <label for="bairro">Bairro</label>
+                <input type="text" name="bairro" id="bairro" class="input"/>
+            </div>
+            <div id="divInput" class="divInput">
+                <label for="localidade">Cidade</label>
+                <input type="text" name="localidade" id="localidade" class="input"/>
+            </div>
+            <div id="divInput" class="divInput">
+                <label for="uf">UF</label>
+                <input type="text" name="uf" id="uf" class="input"/>
+            </div>
+
             <div id="divResultado" class="divResultado ocultar">
 
                 <h2 class="tempCidade">Tempo ***</h2>
                 <h2 class="temperatura">20 °C</h2>
-                <img src="https://openweathermap.org/img/wn/04n.png" alt="Clima" class="icons">
+                <center><img src="https://openweathermap.org/img/wn/04n.png" alt="Clima" class="icons"></center>
                 <h2 class="tempo">Nublado</h2>
                 <h2 class="umidade">Umidade: 70 %</h2>
                 
